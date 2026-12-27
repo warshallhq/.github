@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.png" alt="Warshall. Shortest path to shipped" width="640"></p>
+<p align="center"><img src="header.jpg" alt="Warshall. Shortest path to shipped. Available now at warshall.dev" width="100%"></p>
 
 Workstation for multithreaded brains. The shortest path to shipped.
 
